@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_telecom_hotdeck",
+  "source_file": "Telecom_SASprac.sas",
+  "source_blob_sha": "dbfca31b5288a38b1da2662fbc54e49a1d0f57b6",
+  "source_commit": "c2f1eda5ffd2518776e849b3d2c51e22644bc6b4",
+  "notes": "Hot deck imputation of TotalCharges on the telecom churn data. Only the two paths in script.sas were changed (libname and CSV location); autoexec.sas writes a 75-row sample of telecomm.csv, including 6 rows with blank TotalCharges, so the script's PROC IMPORT reads it unchanged."
+}
