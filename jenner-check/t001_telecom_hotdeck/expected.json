@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-24T14:54:55.641685Z",
+  "_captured_run_id": "r_d5329268a2cd4d49ace70614011bf5e2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE SURVEYIMPUTE used",
+    "NOTE: PROCEDURE FREQ used",
+    "NOTE: PROCEDURE MEANS used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
